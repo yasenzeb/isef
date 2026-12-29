@@ -208,7 +208,7 @@ export const ClassroomMode: React.FC<ClassroomModeProps> = ({ onExit }) => {
               : 'Interactive Smartboard Presentation Active for All 7 Labs'}
           </span>
         </div>
-        <div className="font-mono text-[10px] text-[#a3a3a3]">SciNexa ISEF 2026 · Smart Classroom</div>
+        <div className="font-mono text-[10px] text-[#a3a3a3]">SciNexa · Smart Classroom</div>
       </footer>
     </div>
   );

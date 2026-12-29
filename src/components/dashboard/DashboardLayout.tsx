@@ -258,7 +258,6 @@ export const DashboardLayout: React.FC = () => {
           </span>
           <div className="min-w-0 flex-1">
             <div className="truncate text-[12px] font-medium">SciNexa Academy</div>
-            <div className="text-[10px] text-[#737373]">ISEF 2026 · Egypt</div>
           </div>
           <span className={`sn-badge ${roleMeta.tone} !text-[9px]`}>
             {language === 'ja' ? roleMeta.ja : language === 'fr' ? roleMeta.fr : language === 'de' ? roleMeta.de : ar ? roleMeta.ar : roleMeta.en}
