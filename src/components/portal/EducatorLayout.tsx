@@ -424,7 +424,7 @@ export const EducatorLayout: React.FC = () => {
           <div className="leading-none">
             <div className="text-[15px] font-semibold tracking-[-0.03em]">SciNexa Educator</div>
             <div className="mt-0.5 font-mono text-[8px] uppercase tracking-[0.18em] text-[#a3a3a3]">
-              OBSERVATORY · ISEF 2026
+              OBSERVATORY
             </div>
           </div>
         </Link>
