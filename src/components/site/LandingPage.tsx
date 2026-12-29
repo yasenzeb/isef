@@ -269,7 +269,6 @@ const InteractiveLabsShowcase: React.FC<{ onOpenLab: (id: string) => void }> = (
               {assistantNotice}
             </span>
           </div>
-          <span className="text-[10px] font-mono text-[#1d4ed8] font-bold">ISEF 2026</span>
         </div>
       </div>
     </div>
@@ -331,7 +330,7 @@ export const LandingPage: React.FC = () => {
     switch (language) {
       case 'ja':
         return {
-          eyebrow: 'ISEF 2026 · エジプト・カイロ',
+          eyebrow: 'エジプト・カイロ',
           platformSubtitle: '次世代型対話型3D理科実験プラットフォーム',
           title: 'ブラウザに広がる、高精度な科学実験室。',
           subtitle:
@@ -376,7 +375,7 @@ export const LandingPage: React.FC = () => {
         };
       case 'fr':
         return {
-          eyebrow: 'ISEF 2026 · Le Caire, Égypte',
+          eyebrow: 'Le Caire, Égypte',
           platformSubtitle: 'Plateforme scientifique 3D interactive de nouvelle génération',
           title: 'Le laboratoire de sciences qui tient dans un navigateur.',
           subtitle:
@@ -421,7 +420,7 @@ export const LandingPage: React.FC = () => {
         };
       case 'de':
         return {
-          eyebrow: 'ISEF 2026 · Kairo, Ägypten',
+          eyebrow: 'Kairo, Ägypten',
           platformSubtitle: 'Die interaktive 3D-Wissenschaftsplattform der nächsten Generation',
           title: 'Das wissenschaftliche Labor direkt im Browser.',
           subtitle:
@@ -466,7 +465,7 @@ export const LandingPage: React.FC = () => {
         };
       case 'ar':
         return {
-          eyebrow: 'آيسف ٢٠٢٦ · القاهرة، مصر',
+          eyebrow: 'القاهرة، مصر',
           platformSubtitle: 'المنصة العلمية التفاعلية والمختبرات ثلاثية الأبعاد',
           title: 'مختبر العلوم الذي يتّسع داخل المتصفح.',
           subtitle:
@@ -511,7 +510,7 @@ export const LandingPage: React.FC = () => {
         };
       default:
         return {
-          eyebrow: 'ISEF 2026 · Cairo, Egypt',
+          eyebrow: 'Cairo, Egypt',
           platformSubtitle: 'The Next-Generation Interactive 3D Science Platform',
           title: 'The science lab that fits in a browser.',
           subtitle:
@@ -862,7 +861,6 @@ export const LandingPage: React.FC = () => {
               {
                 h: language === 'ja' ? 'プロジェクト' : language === 'fr' ? 'Projet' : language === 'de' ? 'Projekt' : ar ? 'المشروع' : 'Project',
                 items: [
-                  ['ISEF 2026', '#'],
                   [language === 'ja' ? 'チーム' : ar ? 'الفريق' : 'Team', '#'],
                   [language === 'ja' ? 'ライセンス' : ar ? 'التراخيص' : 'Licenses', '#'],
                 ],
@@ -884,7 +882,7 @@ export const LandingPage: React.FC = () => {
           </div>
 
           <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-[#e5e5e5] pt-6 text-[11px] text-[#737373] md:flex-row md:items-center">
-            <span>© 2026 SciNexa · Islam &amp; Yaseen · ISEF 2026</span>
+            <span>© 2026 SciNexa · Islam &amp; Yaseen</span>
             <span className="font-mono text-[10px] tracking-[0.06em]">b35dcc2b…38123f</span>
           </div>
         </div>
