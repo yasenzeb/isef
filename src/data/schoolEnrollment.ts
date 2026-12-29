@@ -509,7 +509,7 @@ export const calculateStudentLevel = (xp: number) => {
   if (xp < 200) return { level: 1, titleAr: 'مستكشف مبتدئ', titleEn: 'Novice Explorer', nextXp: 200, progress: Math.round((xp / 200) * 100) };
   if (xp < 500) return { level: 2, titleAr: 'باحث معملي', titleEn: 'Lab Researcher', nextXp: 500, progress: Math.round(((xp - 200) / 300) * 100) };
   if (xp < 1000) return { level: 3, titleAr: 'عالم تجريبي', titleEn: 'Experimental Scientist', nextXp: 1000, progress: Math.round(((xp - 500) / 500) * 100) };
-  if (xp < 2000) return { level: 4, titleAr: 'خبير آيسف المعتمد', titleEn: 'Certified ISEF Scholar', nextXp: 2000, progress: Math.round(((xp - 1000) / 1000) * 100) };
+  if (xp < 2000) return { level: 4, titleAr: 'باحث متميز', titleEn: 'Distinguished Scholar', nextXp: 2000, progress: Math.round(((xp - 1000) / 1000) * 100) };
   return { level: 5, titleAr: 'عالم فيزيائي متميز', titleEn: 'Distinguished Fellow', nextXp: 5000, progress: 100 };
 };
 
