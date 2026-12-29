@@ -1021,7 +1021,7 @@ export const translations: Record<Language, Translations> = {
       searchPlaceholder: "臓器、反応、法則、モデルを検索...",
     },
     hero: {
-      badge: "ISEF 2026 出展プロジェクト · エジプト",
+      badge: "エジプト",
       title: "インタラクティブな",
       titleAccent: "科学の探究と実験",
       subtitle: "リアルタイム3Dモデル、物理演算シミュレーション、仮想実験室を通じて、科学の深淵を直感的に体験・学習します。",
