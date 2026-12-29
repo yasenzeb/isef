@@ -223,7 +223,6 @@ export const EducatorPortalLogin: React.FC = () => {
               <h1 className="text-[17px] font-bold text-[#0a0a0a] tracking-tight">
                 SciNexa Educator
               </h1>
-              <span className="sn-badge sn-badge-blue !text-[9px]">ISEF 2026</span>
             </div>
             <p className="text-[11px] text-[#737373] mt-0.5">
               {ar
